@@ -14,19 +14,26 @@ Creating engaging AI videos in Tamil requires structured scene direction, cultur
 * **Repeatable Production Workflow:** Bridges creative filmmaking and software engineering for rapid prototyping of reels, ads, and short-form narratives.
 
 Getting Started
+
 Install dependencies:
 
+'''Markdown
 Bash
 npm install
-Build the TypeScript project:
+'''
 
+Build the TypeScript project:
+'''markdown
 Bash
 npm run build
+'''
 
 Run the studio workflow:
-
+'''Markdown
 Bash
 npm start
+'''
+
 Tech Stack
 Language: TypeScript / Node.js
 
