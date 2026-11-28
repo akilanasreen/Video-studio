@@ -13,19 +13,6 @@ Creating engaging AI videos in Tamil requires structured scene direction, cultur
 * **Tamil Dialogue & Lip-Sync Support:** Designed for natural Tamil spoken lines, character consistency, and clean output rules (e.g., avoiding unwanted on-screen captions/subtitles during generation).
 * **Repeatable Production Workflow:** Bridges creative filmmaking and software engineering for rapid prototyping of reels, ads, and short-form narratives.
 
-## Project Structure
-
-```text
-tamil-veo3-video-studio/
-├── src/
-│   ├── types/          # TypeScript interfaces for scenes, prompts & studio configs
-│   ├── prompts/        # Scene breakdown & Veo 3 prompt templates
-│   ├── tamil/          # Tamil dialogue formatting & localization helpers
-│   └── index.ts        # Main studio entry point & workflow orchestration
-├── package.json
-├── tsconfig.json
-└── README.md
-
 Getting Started
 Install dependencies:
 
