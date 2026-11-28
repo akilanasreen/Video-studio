@@ -13,27 +13,6 @@ Creating engaging AI videos in Tamil requires structured scene direction, cultur
 * **Tamil Dialogue & Lip-Sync Support:** Designed for natural Tamil spoken lines, character consistency, and clean output rules (e.g., avoiding unwanted on-screen captions/subtitles during generation).
 * **Repeatable Production Workflow:** Bridges creative filmmaking and software engineering for rapid prototyping of reels, ads, and short-form narratives.
 
-Getting Started
-
-Install dependencies:
-
-'''Markdown
-Bash
-npm install
-'''
-
-Build the TypeScript project:
-'''markdown
-Bash
-npm run build
-'''
-
-Run the studio workflow:
-'''Markdown
-Bash
-npm start
-'''
-
 Tech Stack
 Language: TypeScript / Node.js
 
